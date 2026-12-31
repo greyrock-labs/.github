@@ -1,0 +1,8 @@
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: [
+    "local>greyrock-labs/renovate-config"
+  ],
+  // Kritika does not review this repository, so no check would hold an update back.
+  automerge: false,
+}
